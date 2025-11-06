@@ -1,0 +1,15 @@
+### Login - get token
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "password": "password123"
+}
+
+### Protected - without token should return 401
+GET http://localhost:3000/protected
+
+### Protected - with token (replace <TOKEN>)
+GET http://localhost:3000/protected
+Authorization: Bearer <TOKEN>
